@@ -1,70 +1,110 @@
 {
-  "generated_at_utc": "2026-11-27T04:10:30.892153+00:00",
+  "generated_at_utc": "2026-11-30T03:21:45.524318+00:00",
   "universe_source": "wikipedia",
   "universe_size": 225,
   "analyzed_count": 225,
   "top_candidates": [
     {
-      "code": "5713",
-      "name": "Sumitomo Metal Mining Co., Ltd.",
-      "close": 6117.0,
-      "tech_score": 30,
-      "tech_reasons": [
-        "RSI30→反発"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER7.3倍（同業界内で割安水準）",
-        "PBR0.77倍（同業界内で割安水準）",
-        "配当利回り3.84%（相対的に高水準）"
-      ],
-      "per": 7.3,
-      "pbr": 0.77,
-      "dividend_yield_pct": 3.84,
-      "score": 65
-    },
-    {
-      "code": "7202",
-      "name": "Isuzu Motors Limited",
-      "close": 2067.0,
-      "tech_score": 15,
-      "tech_reasons": [
-        "52週安値圏から反発"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER10.2倍（同業界内で割安水準）",
-        "PBR0.94倍（同業界内で割安水準）",
-        "配当利回り4.67%（相対的に高水準）"
-      ],
-      "per": 10.2,
-      "pbr": 0.94,
-      "dividend_yield_pct": 4.67,
-      "score": 58
-    },
-    {
       "code": "4183",
       "name": "Mitsui Chemicals, Inc.",
-      "close": 1646.0,
-      "tech_score": 15,
+      "close": 1665.0,
+      "tech_score": 35,
       "tech_reasons": [
+        "MACDゴールデンクロス",
         "52週安値圏から反発"
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
         "PER7.1倍（同業界内で割安水準）",
-        "PBR0.67倍（同業界内で割安水準）",
-        "配当利回り4.72%（相対的に高水準）"
+        "PBR0.68倍（同業界内で割安水準）",
+        "配当利回り4.56%（相対的に高水準）"
       ],
       "per": 7.1,
-      "pbr": 0.67,
-      "dividend_yield_pct": 4.72,
+      "pbr": 0.68,
+      "dividend_yield_pct": 4.56,
+      "score": 68
+    },
+    {
+      "code": "5019",
+      "name": "Idemitsu Kosan Co.,Ltd.",
+      "close": 1240.5,
+      "tech_score": 35,
+      "tech_reasons": [
+        "MACDゴールデンクロス",
+        "52週安値圏から反発"
+      ],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER11.2倍（同業界内で割安水準）",
+        "PBR0.86倍（同業界内で割安水準）",
+        "配当利回り3.53%（相対的に高水準）"
+      ],
+      "per": 11.2,
+      "pbr": 0.86,
+      "dividend_yield_pct": 3.53,
+      "score": 68
+    },
+    {
+      "code": "5714",
+      "name": "Dowa Holdings Co., Ltd.",
+      "close": 8015.0,
+      "tech_score": 20,
+      "tech_reasons": [
+        "MACDゴールデンクロス"
+      ],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER5.2倍（同業界内で割安水準）",
+        "PBR0.98倍（同業界内で割安水準）",
+        "配当利回り5.32%（相対的に高水準）"
+      ],
+      "per": 5.2,
+      "pbr": 0.98,
+      "dividend_yield_pct": 5.32,
+      "score": 60
+    },
+    {
+      "code": "5406",
+      "name": "Kobe Steel, Ltd.",
+      "close": 1975.0,
+      "tech_score": 20,
+      "tech_reasons": [
+        "MACDゴールデンクロス"
+      ],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER10.4倍（同業界内で割安水準）",
+        "PBR0.59倍（同業界内で割安水準）",
+        "配当利回り4.14%（相対的に高水準）"
+      ],
+      "per": 10.4,
+      "pbr": 0.59,
+      "dividend_yield_pct": 4.14,
+      "score": 60
+    },
+    {
+      "code": "7202",
+      "name": "Isuzu Motors Limited",
+      "close": 2083.0,
+      "tech_score": 15,
+      "tech_reasons": [
+        "52週安値圏から反発"
+      ],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER10.3倍（同業界内で割安水準）",
+        "PBR0.94倍（同業界内で割安水準）",
+        "配当利回り4.56%（相対的に高水準）"
+      ],
+      "per": 10.3,
+      "pbr": 0.94,
+      "dividend_yield_pct": 4.56,
       "score": 58
     },
     {
       "code": "4005",
       "name": "Sumitomo Chemical Company, Limited",
-      "close": 474.1,
+      "close": 478.9,
       "tech_score": 15,
       "tech_reasons": [
         "52週安値圏から反発"
@@ -73,88 +113,51 @@
       "fundamental_reasons": [
         "PER7.5倍（同業界内で割安水準）",
         "PBR0.68倍（同業界内で割安水準）",
-        "配当利回り3.9%（相対的に高水準）"
+        "配当利回り3.82%（相対的に高水準）"
       ],
       "per": 7.5,
       "pbr": 0.68,
-      "dividend_yield_pct": 3.9,
-      "score": 58
-    },
-    {
-      "code": "5406",
-      "name": "Kobe Steel, Ltd.",
-      "close": 1933.5,
-      "tech_score": 15,
-      "tech_reasons": [
-        "52週安値圏から反発"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER10.3倍（同業界内で割安水準）",
-        "PBR0.58倍（同業界内で割安水準）",
-        "配当利回り4.23%（相対的に高水準）"
-      ],
-      "per": 10.3,
-      "pbr": 0.58,
-      "dividend_yield_pct": 4.23,
+      "dividend_yield_pct": 3.82,
       "score": 58
     },
     {
       "code": "2768",
       "name": "Sojitz Corporation",
-      "close": 4910.0,
+      "close": 5030.0,
       "tech_score": 15,
       "tech_reasons": [
         "52週安値圏から反発"
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
-        "PER8.4倍（同業界内で割安水準）",
-        "PBR0.88倍（同業界内で割安水準）",
-        "配当利回り3.77%（相対的に高水準）"
+        "PER8.6倍（同業界内で割安水準）",
+        "PBR0.91倍（同業界内で割安水準）",
+        "配当利回り3.67%（相対的に高水準）"
       ],
-      "per": 8.4,
-      "pbr": 0.88,
-      "dividend_yield_pct": 3.77,
+      "per": 8.6,
+      "pbr": 0.91,
+      "dividend_yield_pct": 3.67,
       "score": 58
     },
     {
-      "code": "1925",
-      "name": "Daiwa House Industry Co., Ltd.",
-      "close": 2327.5,
-      "tech_score": 10,
+      "code": "543A",
+      "name": "Hino Motors Ltd.",
+      "close": 259.0,
+      "tech_score": 45,
       "tech_reasons": [
-        "移動平均は上昇トレンド"
+        "移動平均は上昇トレンド",
+        "RSI33（売られすぎ）",
+        "52週安値圏から反発"
       ],
-      "fundamental_score": 100,
+      "fundamental_score": 67,
       "fundamental_reasons": [
-        "PER10.1倍（同業界内で割安水準）",
-        "PBR0.97倍（同業界内で割安水準）",
-        "配当利回り4.0%（相対的に高水準）"
+        "PER1.3倍（同業界内で割安水準）",
+        "PBR0.74倍（同業界内で割安水準）"
       ],
-      "per": 10.1,
-      "pbr": 0.97,
-      "dividend_yield_pct": 4.0,
-      "score": 55
-    },
-    {
-      "code": "1928",
-      "name": "Sekisui House, Ltd.",
-      "close": 3492.0,
-      "tech_score": 10,
-      "tech_reasons": [
-        "移動平均は上昇トレンド"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER8.9倍（同業界内で割安水準）",
-        "PBR1.01倍（同業界内で割安水準）",
-        "配当利回り4.16%（相対的に高水準）"
-      ],
-      "per": 8.9,
-      "pbr": 1.01,
-      "dividend_yield_pct": 4.16,
-      "score": 55
+      "per": 1.3,
+      "pbr": 0.74,
+      "dividend_yield_pct": 3.17,
+      "score": 56
     }
   ]
 }
