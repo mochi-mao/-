@@ -1,28 +1,9 @@
 {
-  "generated_at_utc": "2026-12-02T17:23:29.133682+00:00",
+  "generated_at_utc": "2026-12-03T21:29:48.977097+00:00",
   "universe_source": "wikipedia",
   "universe_size": 225,
   "analyzed_count": 225,
   "top_candidates": [
-    {
-      "code": "4183",
-      "name": "Mitsui Chemicals, Inc.",
-      "close": NaN,
-      "tech_score": 20,
-      "tech_reasons": [
-        "MACDゴールデンクロス"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER7.3倍（同業界内で割安水準）",
-        "PBR0.7倍（同業界内で割安水準）",
-        "配当利回り4.35%（相対的に高水準）"
-      ],
-      "per": 7.3,
-      "pbr": 0.7,
-      "dividend_yield_pct": 4.35,
-      "score": 60
-    },
     {
       "code": "4005",
       "name": "Sumitomo Chemical Company, Limited",
@@ -33,89 +14,13 @@
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
-        "PER7.5倍（同業界内で割安水準）",
-        "PBR0.69倍（同業界内で割安水準）",
-        "配当利回り3.71%（相対的に高水準）"
+        "PER7.8倍（同業界内で割安水準）",
+        "PBR0.7倍（同業界内で割安水準）",
+        "配当利回り3.72%（相対的に高水準）"
       ],
-      "per": 7.5,
-      "pbr": 0.69,
-      "dividend_yield_pct": 3.71,
-      "score": 60
-    },
-    {
-      "code": "9101",
-      "name": "Nippon Yusen Kabushiki Kaisha",
-      "close": NaN,
-      "tech_score": 20,
-      "tech_reasons": [
-        "MACDゴールデンクロス"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER9.1倍（同業界内で割安水準）",
-        "PBR0.87倍（同業界内で割安水準）",
-        "配当利回り4.81%（相対的に高水準）"
-      ],
-      "per": 9.1,
-      "pbr": 0.87,
-      "dividend_yield_pct": 4.81,
-      "score": 60
-    },
-    {
-      "code": "5714",
-      "name": "Dowa Holdings Co., Ltd.",
-      "close": NaN,
-      "tech_score": 20,
-      "tech_reasons": [
-        "MACDゴールデンクロス"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER5.2倍（同業界内で割安水準）",
-        "PBR0.97倍（同業界内で割安水準）",
-        "配当利回り5.16%（相対的に高水準）"
-      ],
-      "per": 5.2,
-      "pbr": 0.97,
-      "dividend_yield_pct": 5.16,
-      "score": 60
-    },
-    {
-      "code": "5019",
-      "name": "Idemitsu Kosan Co.,Ltd.",
-      "close": NaN,
-      "tech_score": 20,
-      "tech_reasons": [
-        "MACDゴールデンクロス"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER11.1倍（同業界内で割安水準）",
-        "PBR0.86倍（同業界内で割安水準）",
-        "配当利回り3.52%（相対的に高水準）"
-      ],
-      "per": 11.1,
-      "pbr": 0.86,
-      "dividend_yield_pct": 3.52,
-      "score": 60
-    },
-    {
-      "code": "5406",
-      "name": "Kobe Steel, Ltd.",
-      "close": NaN,
-      "tech_score": 20,
-      "tech_reasons": [
-        "MACDゴールデンクロス"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER10.5倍（同業界内で割安水準）",
-        "PBR0.59倍（同業界内で割安水準）",
-        "配当利回り4.04%（相対的に高水準）"
-      ],
-      "per": 10.5,
-      "pbr": 0.59,
-      "dividend_yield_pct": 4.04,
+      "per": 7.8,
+      "pbr": 0.7,
+      "dividend_yield_pct": 3.72,
       "score": 60
     },
     {
@@ -130,11 +35,11 @@
       "fundamental_reasons": [
         "PER10.1倍（同業界内で割安水準）",
         "PBR0.63倍（同業界内で割安水準）",
-        "配当利回り3.42%（相対的に高水準）"
+        "配当利回り3.46%（相対的に高水準）"
       ],
       "per": 10.1,
       "pbr": 0.63,
-      "dividend_yield_pct": 3.42,
+      "dividend_yield_pct": 3.46,
       "score": 60
     },
     {
@@ -147,14 +52,101 @@
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
-        "PER8.5倍（同業界内で割安水準）",
-        "PBR0.9倍（同業界内で割安水準）",
-        "配当利回り3.55%（相対的に高水準）"
+        "PER8.8倍（同業界内で割安水準）",
+        "PBR0.92倍（同業界内で割安水準）",
+        "配当利回り3.59%（相対的に高水準）"
       ],
-      "per": 8.5,
-      "pbr": 0.9,
-      "dividend_yield_pct": 3.55,
+      "per": 8.8,
+      "pbr": 0.92,
+      "dividend_yield_pct": 3.59,
       "score": 60
+    },
+    {
+      "code": "7261",
+      "name": "Mazda Motor Corporation",
+      "close": NaN,
+      "tech_score": 8,
+      "tech_reasons": [
+        "出来高増加(1.7倍)"
+      ],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER5.3倍（同業界内で割安水準）",
+        "PBR0.34倍（同業界内で割安水準）",
+        "配当利回り5.17%（相対的に高水準）"
+      ],
+      "per": 5.3,
+      "pbr": 0.34,
+      "dividend_yield_pct": 5.17,
+      "score": 54
+    },
+    {
+      "code": "7202",
+      "name": "Isuzu Motors Limited",
+      "close": NaN,
+      "tech_score": 0,
+      "tech_reasons": [],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER10.3倍（同業界内で割安水準）",
+        "PBR0.94倍（同業界内で割安水準）",
+        "配当利回り4.56%（相対的に高水準）"
+      ],
+      "per": 10.3,
+      "pbr": 0.94,
+      "dividend_yield_pct": 4.56,
+      "score": 50
+    },
+    {
+      "code": "4183",
+      "name": "Mitsui Chemicals, Inc.",
+      "close": NaN,
+      "tech_score": 0,
+      "tech_reasons": [],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER7.5倍（同業界内で割安水準）",
+        "PBR0.71倍（同業界内で割安水準）",
+        "配当利回り4.38%（相対的に高水準）"
+      ],
+      "per": 7.5,
+      "pbr": 0.71,
+      "dividend_yield_pct": 4.38,
+      "score": 50
+    },
+    {
+      "code": "1925",
+      "name": "Daiwa House Industry Co., Ltd.",
+      "close": NaN,
+      "tech_score": 0,
+      "tech_reasons": [],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER9.9倍（同業界内で割安水準）",
+        "PBR0.96倍（同業界内で割安水準）",
+        "配当利回り4.06%（相対的に高水準）"
+      ],
+      "per": 9.9,
+      "pbr": 0.96,
+      "dividend_yield_pct": 4.06,
+      "score": 50
+    },
+    {
+      "code": "1928",
+      "name": "Sekisui House, Ltd.",
+      "close": NaN,
+      "tech_score": 0,
+      "tech_reasons": [],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER8.6倍（同業界内で割安水準）",
+        "PBR0.98倍（同業界内で割安水準）",
+        "配当利回り4.32%（相対的に高水準）"
+      ],
+      "per": 8.6,
+      "pbr": 0.98,
+      "dividend_yield_pct": 4.32,
+      "score": 50
     }
   ]
 }
