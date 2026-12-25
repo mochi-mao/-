@@ -1,13 +1,33 @@
 {
-  "generated_at_utc": "2026-12-24T02:29:48.752143+00:00",
+  "generated_at_utc": "2026-12-25T02:28:53.352673+00:00",
   "universe_source": "wikipedia",
   "universe_size": 225,
   "analyzed_count": 225,
   "top_candidates": [
     {
+      "code": "8304",
+      "name": "Aozora Bank, Ltd.",
+      "close": 2769.0,
+      "tech_score": 40,
+      "tech_reasons": [
+        "RSI33（売られすぎ）",
+        "MACDゴールデンクロス"
+      ],
+      "fundamental_score": 100,
+      "fundamental_reasons": [
+        "PER12.4倍（同業界内で割安水準）",
+        "PBR0.76倍（同業界内で割安水準）",
+        "配当利回り3.54%（相対的に高水準）"
+      ],
+      "per": 12.4,
+      "pbr": 0.76,
+      "dividend_yield_pct": 3.54,
+      "score": 70
+    },
+    {
       "code": "1925",
       "name": "Daiwa House Industry Co., Ltd.",
-      "close": 2346.0,
+      "close": 2357.5,
       "tech_score": 30,
       "tech_reasons": [
         "移動平均は上昇トレンド",
@@ -16,18 +36,18 @@
       "fundamental_score": 100,
       "fundamental_reasons": [
         "PER10.1倍（同業界内で割安水準）",
-        "PBR0.97倍（同業界内で割安水準）",
+        "PBR0.98倍（同業界内で割安水準）",
         "配当利回り4.01%（相対的に高水準）"
       ],
       "per": 10.1,
-      "pbr": 0.97,
+      "pbr": 0.98,
       "dividend_yield_pct": 4.01,
       "score": 65
     },
     {
       "code": "8253",
       "name": "Credit Saison Co., Ltd.",
-      "close": 4891.0,
+      "close": 4921.0,
       "tech_score": 30,
       "tech_reasons": [
         "移動平均は上昇トレンド",
@@ -35,19 +55,19 @@
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
-        "PER8.9倍（同業界内で割安水準）",
+        "PER9.0倍（同業界内で割安水準）",
         "PBR0.89倍（同業界内で割安水準）",
-        "配当利回り7.17%（相対的に高水準）"
+        "配当利回り7.18%（相対的に高水準）"
       ],
-      "per": 8.9,
+      "per": 9.0,
       "pbr": 0.89,
-      "dividend_yield_pct": 7.17,
+      "dividend_yield_pct": 7.18,
       "score": 65
     },
     {
       "code": "5401",
       "name": "Nippon Steel Corporation",
-      "close": 700.5,
+      "close": 709.9,
       "tech_score": 30,
       "tech_reasons": [
         "移動平均は上昇トレンド",
@@ -55,108 +75,89 @@
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
-        "PER10.2倍（同業界内で割安水準）",
-        "PBR0.63倍（同業界内で割安水準）",
+        "PER10.3倍（同業界内で割安水準）",
+        "PBR0.64倍（同業界内で割安水準）",
         "配当利回り3.45%（相対的に高水準）"
       ],
-      "per": 10.2,
-      "pbr": 0.63,
+      "per": 10.3,
+      "pbr": 0.64,
       "dividend_yield_pct": 3.45,
       "score": 65
     },
     {
       "code": "7261",
       "name": "Mazda Motor Corporation",
-      "close": 1097.5,
+      "close": 1087.5,
       "tech_score": 20,
       "tech_reasons": [
         "MACDゴールデンクロス"
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
-        "PER5.6倍（同業界内で割安水準）",
+        "PER5.5倍（同業界内で割安水準）",
         "PBR0.36倍（同業界内で割安水準）",
-        "配当利回り5.29%（相対的に高水準）"
+        "配当利回り5.18%（相対的に高水準）"
       ],
-      "per": 5.6,
+      "per": 5.5,
       "pbr": 0.36,
-      "dividend_yield_pct": 5.29,
+      "dividend_yield_pct": 5.18,
       "score": 60
     },
     {
-      "code": "8304",
-      "name": "Aozora Bank, Ltd.",
-      "close": 2764.5,
+      "code": "1928",
+      "name": "Sekisui House, Ltd.",
+      "close": 3272.0,
       "tech_score": 20,
       "tech_reasons": [
         "MACDゴールデンクロス"
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
-        "PER12.3倍（同業界内で割安水準）",
-        "PBR0.76倍（同業界内で割安水準）",
-        "配当利回り3.53%（相対的に高水準）"
+        "PER8.5倍（同業界内で割安水準）",
+        "PBR0.97倍（同業界内で割安水準）",
+        "配当利回り4.51%（相対的に高水準）"
       ],
-      "per": 12.3,
-      "pbr": 0.76,
-      "dividend_yield_pct": 3.53,
-      "score": 60
-    },
-    {
-      "code": "9101",
-      "name": "Nippon Yusen Kabushiki Kaisha",
-      "close": 6961.0,
-      "tech_score": 20,
-      "tech_reasons": [
-        "MACDゴールデンクロス"
-      ],
-      "fundamental_score": 100,
-      "fundamental_reasons": [
-        "PER9.2倍（同業界内で割安水準）",
-        "PBR0.88倍（同業界内で割安水準）",
-        "配当利回り4.78%（相対的に高水準）"
-      ],
-      "per": 9.2,
-      "pbr": 0.88,
-      "dividend_yield_pct": 4.78,
+      "per": 8.5,
+      "pbr": 0.97,
+      "dividend_yield_pct": 4.51,
       "score": 60
     },
     {
       "code": "5019",
       "name": "Idemitsu Kosan Co.,Ltd.",
-      "close": 1144.5,
-      "tech_score": 15,
+      "close": 1143.5,
+      "tech_score": 20,
       "tech_reasons": [
-        "52週安値圏から反発"
+        "RSI32（売られすぎ）"
       ],
       "fundamental_score": 100,
       "fundamental_reasons": [
         "PER3.0倍（同業界内で割安水準）",
         "PBR0.8倍（同業界内で割安水準）",
-        "配当利回り3.93%（相対的に高水準）"
+        "配当利回り3.86%（相対的に高水準）"
       ],
       "per": 3.0,
       "pbr": 0.8,
-      "dividend_yield_pct": 3.93,
-      "score": 58
+      "dividend_yield_pct": 3.86,
+      "score": 60
     },
     {
-      "code": "3289",
-      "name": "Tokyu Fudosan Holdings Corporation",
-      "close": 1233.0,
-      "tech_score": 15,
+      "code": "8306",
+      "name": "Mitsubishi UFJ Financial Group, Inc.",
+      "close": 3045.0,
+      "tech_score": 50,
       "tech_reasons": [
-        "52週安値圏から反発"
+        "RSI34→反発",
+        "MACDゴールデンクロス"
       ],
-      "fundamental_score": 100,
+      "fundamental_score": 67,
       "fundamental_reasons": [
-        "PER11.4倍（同業界内で割安水準）",
-        "PBR0.96倍（同業界内で割安水準）",
-        "配当利回り4.06%（相対的に高水準）"
+        "PER12.5倍（同業界内で割安水準）",
+        "配当利回り3.43%（相対的に高水準）"
       ],
-      "per": 11.4,
-      "pbr": 0.96,
-      "dividend_yield_pct": 4.06,
+      "per": 12.5,
+      "pbr": 1.5,
+      "dividend_yield_pct": 3.43,
       "score": 58
     }
   ]
